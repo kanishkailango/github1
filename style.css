@@ -1,0 +1,31 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  font-family: Arial, sans-serif;
+  background: #eef2ff;
+}
+
+.card {
+  padding: 30px;
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px #0002;
+}
+
+#count {
+  font-size: 48px;
+  margin: 16px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 4px;
+  border: 0;
+  border-radius: 6px;
+  background: royalblue;
+  color: white;
+  cursor: pointer;
+}
